@@ -1,0 +1,8 @@
+pandas>=2.0
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+oracledb>=2.0
+pymssql>=2.2
+requests>=2.31
+beautifulsoup4>=4.12
+python-dotenv>=1.0
